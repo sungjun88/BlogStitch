@@ -1,0 +1,19 @@
+.browser-profile/
+.naver-upload-cache/
+# Travel projects and generated media stay outside the program repository.
+research/
+**/_blog_thumbnails/
+**/SelectedPic/
+*.blog
+*.legacy.json
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.heic
+*.heif
+*.mp4
+*.mov
+*.avi
+*.mkv
